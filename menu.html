@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Principal - Gestión de Gallos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<h1>Registro de Gallos</h1>
+    <ul class="nav-links">
+        <li><a href="menu.html">Menú Principal</a></li>
+        <li><a href="estadisticas.html">Estadísticas</a></li>
+        <li><a href="regallo.html">Registrar Gallo</a></li>
+        <li><a href="garegi.html">Gallos Registrados</a></li>
+        <li><a href="calificar_gallos.html">Calificacion de gallos</a></li>
+        <li><a href="#" id="logoutButton">Cerrar Sesión</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+<section class="menu-container">
+<h2>Panel Principal</h2>
+    <div class="cards-grid">
+    <div class="card" id="cardTotalAves">
+    <div class="card-icon">🐔</div> <h3>Total de Aves</h3>
+    <p contenteditable="true" class="editable-counter" data-key="totalAves">0</p>
+    </div>
+
+    <div class="card" id="cardPadrotes">
+    <div class="card-icon">🐓</div> <h3>Padrotes</h3>
+    <p contenteditable="true" class="editable-counter" data-key="padrotes">0</p>
+    </div>
+
+    <div class="card" id="cardMadrillas">
+    <div class="card-icon">🐣</div> <h3>Madrillas</h3>
+    <p contenteditable="true" class="editable-counter" data-key="madrillas">0</p>
+    </div>
+
+    <div class="card" id="cardPollos">
+    <div class="card-icon">🐥</div> <h3>Pollos</h3>
+    <p contenteditable="true" class="editable-counter" data-key="pollos">0</p>
+    </div>
+    </div>
+</section>
+</main>
+
+<script src="java.js"></script>
+</body>
+</html>

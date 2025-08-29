@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Gestión de Gallos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Registro de Gallos</h1>
+        </nav>
+    </header>
+
+    <main>
+        <section class="auth-container">
+            <h2>Crear Cuenta</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="regUsername">Usuario:</label>
+                    <input type="text" id="regUsername" name="regUsername" required>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">Contraseña:</label>
+                    <input type="password" id="regPassword" name="regPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="regConfirmPassword">Confirmar Contraseña:</label>
+                    <input type="password" id="regConfirmPassword" name="regConfirmPassword" required>
+                </div>
+                <button type="submit" class="btn">Registrarse</button>
+                <p class="auth-switch">¿Ya tienes cuenta? <a href="index.html">Inicia sesión aquí</a></p>
+                <p id="registerMessage" class="error-message"></p>
+            </form>
+        </section>
+    </main>
+
+
+    <script src="java.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallos Registrados - Gestión de Gallos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Registro de Gallos</h1>
+            <ul class="nav-links">
+                <li><a href="menu.html">Menú Principal</a></li>
+                <li><a href="estadisticas.html">Estadísticas</a></li>
+                <li><a href="regallo.html">Registrar Gallo</a></li>
+                <li><a href="garegi.html">Gallos Registrados</a></li>
+                <li><a href="calificar_gallos.html">Calificacion de gallos</a></li>
+                <li><a href="#" id="logoutButton">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="table-container">
+            <h2>Listado de Gallos Registrados</h2>
+            <div class="search-container">
+                <label for="buscarPlaca">Buscar por Placa:</label>
+                <input type="text" id="buscarPlaca" placeholder="Ingrese número de placa">
+            </div>
+            <table id="tablaGallos">
+                <thead>
+                    <tr>
+                        <th>Placa</th>
+                        <th>Propietario</th>
+                        <th>Fecha Nacimiento</th>
+                        <th>Color Principal</th>
+                        <th>Marca</th>
+                        <th>Tipo</th>
+                        <th>Sexo</th>
+                        <th>Foto</th>
+                        <th>Acciones</th>
+                        <th id="calificacionHeader">Calificación</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+            <p id="noGallosMessage" style="display: none; text-align: center; margin-top: 20px;">No hay gallos registrados o que coincidan con la búsqueda.</p>
+            
+            <div id="calificacionRecibidaContainer" style="display: none; margin-top: 30px; padding: 20px; background-color: #e6ffe6; border: 1px solid #c6f6c6; border-radius: 8px;">
+                <h3>Última Calificación Recibida:</h3>
+                <p><strong>Placa del Gallo:</strong> <span id="placaGalloDisplay"></span></p>
+                <p><strong>Calificación:</strong> <span id="calificacionDisplay"></span></p>
+                <p><strong>Comentarios:</strong> <span id="comentariosDisplay"></span></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="java.js"></script>
+</body>
+</html>
